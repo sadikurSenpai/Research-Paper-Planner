@@ -1,6 +1,6 @@
-# Mini-Research Digest
+# Research Paper Planner
 
-**Mini-Research Digest** is an intelligent, multi-agent AI system designed to automate the generation of novel research approaches. It acts as a comprehensive research assistant that validates ideas, gathers literature, and synthesizes new experimental directions.
+**Research Paper Planner** is an intelligent, multi-agent AI system designed to automate the generation of novel research approaches. It acts as a comprehensive research assistant that validates ideas, gathers literature, and synthesizes new experimental directions.
 
 ## Key Features
 
